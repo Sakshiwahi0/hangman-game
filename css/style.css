@@ -1,0 +1,25 @@
+@mixin center {
+  text-align: center;
+}
+
+body {
+  @include center;
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+img {
+  width: 180px;
+  margin: 10px;
+}
+
+input {
+  padding: 5px;
+  width: 40px;
+  text-align: center;
+}
+
+button {
+  padding: 6px;
+  margin: 5px;
+}
